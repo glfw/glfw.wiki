@@ -4,7 +4,7 @@
 - Enumerable controller objects
 - Controller connection callback (mirror monitor callback)
 - Context objects, `GLFW_CLIENT_API` = `GLFW_NO_CONTEXT`
-- Merge character callbacks
+- Replace character callbacks with text callback
 - Put major version number in shared/dynamic library name
 - Replace `glfwGetWindowAttrib` with accessors
 - Possible adaption to positioning-less Wayland
