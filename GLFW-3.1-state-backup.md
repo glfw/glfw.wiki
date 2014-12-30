@@ -1,5 +1,4 @@
 * OS X window damage event check
-* OS X `cursorInside` not initialized
 * Direct cursor position query
 * Direct focus, iconification and visibility queries
 * Resolve `focusedWindow`
