@@ -1,6 +1,4 @@
 * OS X window damage event check
-* Direct cursor position query
-* Direct focus, iconification and visibility queries
 * Resolve `focusedWindow`
 * Resolve naming of CMake config files
 * Fix config file link-time dependency list
