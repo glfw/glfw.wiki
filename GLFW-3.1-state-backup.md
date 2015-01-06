@@ -1,5 +1,4 @@
 * Resolve `focusedWindow`
-* Resolve naming of CMake config files
 * Fix config file link-time dependency list
 * Verify direct HMD mode
 * Describe release in readme
