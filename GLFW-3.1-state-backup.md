@@ -1,1 +1,0 @@
-* Sort out zero vs GLboolean
