@@ -1,0 +1,21 @@
+- NanoVG rendering for tests
+- :skull::gun: OpenGL 1.x and :rocket: it to :moon:
+- list more alternative extension loaders
+- remove or use mailing list
+- ponder use of blendish for tests
+- ponder cursor delta callback
+- start writing CTest tests
+- investigate whether to use CPack
+- automate Windows binary compilation
+- FPS control example
+- fix particle example jitter
+- try to remove `focusedWindow`
+- decide whether to 3.1.1
+- push `windows.h` fix to glad
+- rename `modes` to `monitors`
+- merge `peter`, `cursor`, `accuracy` and `cursoranim`
+- add monitor and mode randomization options to `reopen`
+- better window titles for `sharing`
+- add undecorated option to `windows`
+- look into vsync jitter on Aero with GeForce again
+- settle on new branching model
