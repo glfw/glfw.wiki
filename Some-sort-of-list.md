@@ -19,3 +19,4 @@
 - add undecorated option to `windows`
 - look into vsync jitter on Aero with GeForce again
 - settle on new branching model
+- add more dynamic loading where sane
