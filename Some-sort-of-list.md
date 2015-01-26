@@ -1,4 +1,3 @@
-- NanoVG rendering for tests
 - :skull::gun: OpenGL 1.x and :rocket: it to :moon:
 - list more alternative extension loaders
 - remove or use mailing list
@@ -16,3 +15,5 @@
 - look into vsync jitter on Aero with GeForce again
 - settle on new branching model
 - add more dynamic loading where sane
+- add support for EGL 1.5 where available
+- fix function loading for EGL backend
