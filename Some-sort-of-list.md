@@ -1,4 +1,4 @@
-- :skull::gun: OpenGL 1.x and :rocket: it to :moon:
+- :skull::gun: OpenGL 1.x use in examples
 - list more alternative extension loaders
 - ponder cursor delta callback
 - FPS control example
