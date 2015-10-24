@@ -15,3 +15,4 @@
 - Separate video mode from window
 - Remove auto-iconification
 - Revert to map monitors to CRTCs unless major legacy Oculus clones appear
+- Remove window parameter of clipboard functions
