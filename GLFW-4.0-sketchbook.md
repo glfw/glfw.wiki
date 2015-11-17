@@ -16,4 +16,5 @@
 - Remove auto-iconification
 - Revert to map monitors to CRTCs unless major legacy Oculus clones appear
 - Remove window parameter of clipboard functions
+- Make `GLFW_DONT_CARE` default for context version hints
 - Replace empty events with custom events that carry a pointer
