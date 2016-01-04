@@ -18,3 +18,5 @@
 - Remove window parameter of clipboard functions
 - Make `GLFW_DONT_CARE` default for context version hints
 - Replace empty events with custom events that carry a pointer
+- Unify `GLFW*proc` to `GLFWproc`
+- Add `APIENTRY` to `GLFWproc`
