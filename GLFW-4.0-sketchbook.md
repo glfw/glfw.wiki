@@ -21,3 +21,4 @@
 - Unify `GLFW*proc` to `GLFWproc`
 - Add `APIENTRY` to `GLFWproc`
 - Sane function pointer typedefs
+- Move to enums for tokens
