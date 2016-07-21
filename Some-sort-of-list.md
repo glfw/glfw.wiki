@@ -1,8 +1,14 @@
 - :skull::gun: OpenGL 1.x use in examples
 - list more alternative extension loaders
-- ponder cursor delta callback
+- ponder cursor delta callback or input mode
 - FPS control example
-- fix particle example jitter
-- add monitor and mode randomization options to `reopen`
+- fix particle example
 - better window titles for `sharing`
-- add more dynamic loading where sane
+- precise refresh rate sample code
+- finish moving website to GitHub pages
+- add frameworks like LWJGL and libGDX to website
+- add Steam games to website (if media page will be kept)
+- write community texts for forum
+- raise bus factor further
+- add common tasks guide to documentation
+- add troubleshooting section somewhere
