@@ -12,3 +12,5 @@
 - raise bus factor further
 - add common tasks guide to documentation
 - add troubleshooting section somewhere
+- application build method tests
+- possibly mention GLEQ somewhere
