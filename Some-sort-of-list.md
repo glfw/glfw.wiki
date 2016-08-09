@@ -2,6 +2,7 @@
 - list more alternative extension loaders
 - ponder cursor delta callback or input mode
 - FPS control example
+- nutshell guide
 - fix particle example
 - better window titles for `sharing`
 - precise refresh rate sample code
