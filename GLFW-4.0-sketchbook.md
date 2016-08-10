@@ -10,6 +10,7 @@
 - Possible adaption to positioning-less Wayland
 - Cleanup of float vs. double
 - Cleanup of signed vs. unsigned
+- Rename `GLFW_CLIENT_API` to `GLFW_CONTEXT_TYPE`
 - Removal of `GLFW_CURSOR_HIDDEN`
 - Change OS X prefix to `OSX`
 - Separate video mode from window
