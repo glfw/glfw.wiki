@@ -2,7 +2,6 @@
 
 - Rename joystick to controller
 - Enumerable controller objects
-- Controller connection callback (mirror monitor callback)
 - Context objects
 - Replace character callbacks with text callback
 - Put major version number in shared/dynamic library name
