@@ -4,7 +4,6 @@
 - FPS control example
 - nutshell guide
 - fix particle example
-- better window titles for `sharing`
 - precise refresh rate sample code
 - finish moving website to GitHub pages
 - add frameworks like LWJGL and libGDX to website
