@@ -13,3 +13,4 @@
 - add troubleshooting section somewhere
 - application build method tests
 - possibly mention GLEQ somewhere
+- expose feature initialization failure somehow
