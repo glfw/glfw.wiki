@@ -1,5 +1,4 @@
-- OS X chdir
-- OS X menubar
-- OS X Retina
+- macOS chdir
+- macOS menubar
 - Win32 DPI mode
-- EGL?
+- Reference counted init (diamond DLL dependencies, #469)
