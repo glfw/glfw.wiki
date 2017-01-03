@@ -24,3 +24,4 @@
 - Move to enums for tokens
 - Add return value error indication where possible
 - Sort out `SRGB_CAPABLE` vs. `COLORSPACE`
+- Make space between last key and `GLFW_KEY_LAST`
