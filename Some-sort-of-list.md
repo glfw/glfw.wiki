@@ -1,13 +1,11 @@
+## Code
 - :skull::gun: OpenGL 1.x use in examples
-- list more alternative extension loaders
 - ponder cursor delta callback or input mode
 - FPS control example
 - precise refresh rate sample code
-- finish moving website to GitHub pages
-- write community texts for forum
 - raise bus factor further
-- application build method tests
 - expose feature initialization failure somehow
+- add init hints for macOS full screen features
 
 ## Documentation
 - add common tasks guide
@@ -18,3 +16,7 @@
 - expand build guide
 - clarify list of OpenGL tutorials
 - mention GLEQ somewhere perhaps possibly
+- write community texts for forum
+- list more alternative extension loaders
+- application build method tests
+- finish moving website to GitHub pages
