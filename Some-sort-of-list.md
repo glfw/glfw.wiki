@@ -5,7 +5,7 @@
 - precise refresh rate sample code
 - raise bus factor further
 - expose feature initialization failure somehow
-- add init hints for macOS full screen features
+- add window hints for macOS full screen features
 
 ## Documentation
 - add common tasks guide
