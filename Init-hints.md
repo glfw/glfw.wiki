@@ -1,4 +1,2 @@
-- macOS chdir
-- macOS menubar
 - Win32 DPI mode
 - Reference counted init (diamond DLL dependencies, #469)
