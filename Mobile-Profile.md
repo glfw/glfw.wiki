@@ -11,6 +11,7 @@
 - add platform caps queries (also helps desktop)
 - add touch (also helps desktop)
 - add init weirdness (could be emulated on desktop)
+- add idle event or draw event to make up for main loop loss (we're totally GLUT now)
 - add sensors (also helps desktop)
 - add pause/resume (also helps desktop)
 - add context loss (also helps EGL)
