@@ -1,5 +1,5 @@
 - remove cursors
-- remove titlebar
+- remove titlebar (as a concept)
 - remove window icon
 - remove window pos (NIH, Wayland)
 - remove window size limits
