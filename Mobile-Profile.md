@@ -1,11 +1,13 @@
+### Items that start with remove
 - remove cursors
-- remove titlebar (as a concept)
+- remove decorated, resizable, maximized
+- remove OpenGL
 - remove window icon
 - remove window pos (NIH, Wayland)
 - remove window size limits
 - remove window aspect ratio
 - remove main loop (we're GLUT now)
-
+### Items that start with add
 - add platform caps queries (also helps desktop)
 - add touch (also helps desktop)
 - add init weirdness (could be emulated on desktop)
