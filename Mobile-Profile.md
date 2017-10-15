@@ -2,8 +2,8 @@
 - remove cursors
 - remove decorated, resizable, maximized
 - remove OpenGL
-- remove window icon
-- remove window pos (NIH, Wayland)
+- remove window icon (already ignored on macOS)
+- remove window pos (already ignored on Wayland)
 - remove window size limits
 - remove window aspect ratio
 - remove main loop (we're GLUT now)
