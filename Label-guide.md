@@ -6,7 +6,7 @@ An issue will receive only one of these.  Every issue should get a type eventual
 ### bug
 Bug reports and bug fix pull requests.
 
-### question
+### question, support
 Design discussions, meta-discussions about the project and support requests not caused by an external bug.
 
 ### enhancement
@@ -42,7 +42,7 @@ This issue is high-impact and must be resolved before the next release.
 ## GPU manufacturer
 
 ### Nvidia, Intel, AMD
-This issue applies to only a single GPU manufacturer. These do not indicate CPU manufacturer.
+This issue applies only to specific GPU manufacturers. These do not indicate CPU manufacturer.
 
 ## Platform
 
@@ -57,7 +57,7 @@ This issue relates to [Vulkan](https://en.wikipedia.org/wiki/Vulkan_(API)) suppo
 ### HDR
 This issue relates to high dynamic range in the sense of deep color and/or wide gamut support.
 
-### Rift
+### VR
 This issue relates to rendering to an Oculus Rift, usually via LibOVR.
 
 ### High-DPI
