@@ -9,6 +9,8 @@
 - Possible adaption to positioning-less Wayland
 - Cleanup of float vs. double
 - Cleanup of signed vs. unsigned
+- Change default to compatibility profile
+- Possibly move to built-in config selection
 - Rename `GLFW_CLIENT_API` to `GLFW_CONTEXT_TYPE`
 - Removal of `GLFW_CURSOR_HIDDEN`
 - Change macOS prefix to `MACOS`
