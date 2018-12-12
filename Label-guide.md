@@ -6,7 +6,7 @@ An issue will receive only one of these.  Every issue should get a type eventual
 ### bug
 Bug reports and bug fix pull requests.
 
-### question, support
+### support
 Design discussions, meta-discussions about the project and support requests not caused by an external bug.
 
 ### enhancement
