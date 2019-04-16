@@ -2,6 +2,5 @@
 - Gamma ramp restoration
 - Video mode restoration
 - Win32 window class
-- NSApp
 - Init hints
 - Disabled cursor mode
