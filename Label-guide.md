@@ -31,7 +31,7 @@ This issue appears to make no sense.
 This bug is caused by something other than GLFW and/or the issue submitter's code, in a way that GLFW cannot or should not work around.
 
 ### wontfix
-This issue is valid but has been rejected.
+This is a real issue but has been rejected, either because it's outside the scope of GLFW or because of its negative side-effects.
 
 ### duplicate
 This is a duplicate or near duplicate of an existing issue, usually but not always an older one.  Typically an issue is closed when it is marked as a duplicate.
