@@ -30,3 +30,4 @@
 - Rename `glfwGetVersion` to `glfwGetLibraryVersion`
 - Rename `GLFW_VERSION_*` to `GLFW_HEADER_VERSION_*`
 - Remove focus behavior from `glfwShowWindow`
+- Remove `glfwSetTime` ([rationale](http://discourse.glfw.org/t/poll-rfq-on-glfwsettime/1333))
