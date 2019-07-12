@@ -61,7 +61,7 @@ This issue relates to high dynamic range in the sense of deep color and/or wide 
 This issue relates to rendering to an Oculus Rift, usually via LibOVR.
 
 ### High-DPI
-This issue relates to support for high-resolution monitors such as Apple's Retina.
+This issue relates to support for high-resolution monitors such as Apple's Retina displays.
 
 ### documentation
 This issue relates to the documentation.
