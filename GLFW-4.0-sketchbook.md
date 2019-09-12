@@ -13,6 +13,7 @@
 - Cleanup of signed vs. unsigned
 - Change default to compatibility profile
 - Possibly move to built-in config selection
+- Handle mouse button swapping
 - Rename joystick to controller
 - Rename `GLFW_CLIENT_API` to `GLFW_CONTEXT_TYPE`
 - Rename `glfwGetVersion` to `glfwGetLibraryVersion`
