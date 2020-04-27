@@ -34,3 +34,4 @@
 - Remove window parameter of clipboard functions
 - Remove auto-iconification
 - Remove `GLFW_CURSOR_HIDDEN`
+- Return (English, l10n-able) known names for all known keys
