@@ -2,4 +2,4 @@
 ---
 ### Getting Started
 - [[Home|Home]]
-- [[Example|Home]]
+- [[Example|Example]]
