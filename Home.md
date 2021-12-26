@@ -1,11 +1,6 @@
 ### GLFW 3.3.6 (Stable Version)
 
-<a href="https://linkify.me/XVxIjp0"><img src="https://docs.microsoft.com/en-us/windows/images/windows-logo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/XVxIjp0">GLFW for **Windows**</a>
-
-<a href="https://github.com/glfw/glfw/releases"><img src="https://raw.githubusercontent.com/github/explore/5aa5d7e7250d5a637f32abf934b135411c265db8/topics/apple/apple.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/glfw/glfw/releases">GLFW for **Mac**</a>
-
-<a href="https://github.com/glfw/glfw/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/glfw/glfw/releases">GLFW for **Linux**</a>
-
+<a href="https://github.com/glfw/glfw/releases/latest"><img src="https://www.glfw.org/img/favicon/favicon-196x196.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/XVxIjp0">Download GLFW now</a>
 
 GLFW is an Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan
 application development.  It provides a simple, platform-independent API for
