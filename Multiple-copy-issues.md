@@ -1,6 +1,11 @@
 - Context API TLS
 - Gamma ramp restoration
 - Video mode restoration
-- Win32 window class
-- Init hints
+- Cocoa menu bar
+- Cocoa application delegate
 - Disabled cursor mode
+- Win32 cursor trails setting
+- X11 wait events
+- Wayland wait events
+- X11 clipboard transfer
+- Cocoa current directory
