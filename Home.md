@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ### GLFW 3.3.6 (Stable Version)
 
 <img src="https://www.glfw.org/img/favicon/favicon-196x196.png" width=100 align="middle">
