@@ -1,4 +1,4 @@
-## GLFW 3.3.6
+## GLFW 3.3.7
 ---
 ### Getting Started
 - [[Home|Home]]
