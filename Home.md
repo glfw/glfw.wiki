@@ -2,7 +2,7 @@
 
 <img src="https://www.glfw.org/img/favicon/favicon-196x196.png" width=100 align="middle">
 &nbsp;
-<a style="color: orange" href="https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip">Download GLFW now</a>
+<a style="color: orange" href="https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip">Download GLFW now</a>
 
 GLFW is an Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan
 application development.  It provides a simple, platform-independent API for
