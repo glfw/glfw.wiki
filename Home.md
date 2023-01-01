@@ -2,7 +2,7 @@
 
 <img src="https://www.glfw.org/img/favicon/favicon-196x196.png" width=100 align="middle">
 &nbsp;
-<a style="color: orange" href="https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip">Download GLFW</a>
+<a style="color: orange" href="https://github.com/glfw/glfw/releases/latest">Download GLFW now</a>
 
 GLFW is an Open Source, multi-platform library for OpenGL, OpenGL ES and Vulkan
 application development.  It provides a simple, platform-independent API for
@@ -14,7 +14,7 @@ Linux both X11 and Wayland are supported.
 GLFW is licensed under the [zlib/libpng
 license](https://www.glfw.org/license.html).
 
-You can [download](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) the latest stable release
+You can [download](https://www.glfw.org/download.html) the latest stable release
 as source or Windows binaries, or fetch the `latest` branch from GitHub.  Each
 release starting with 3.0 also has a corresponding [annotated
 tag](https://github.com/glfw/glfw/releases) with source and binary archives.
